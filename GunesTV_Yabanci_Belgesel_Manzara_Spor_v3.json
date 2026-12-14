@@ -1,0 +1,385 @@
+{
+  "channels": [
+    {
+      "country": "United Kingdom",
+      "category": "Tarih ve Arkeoloji",
+      "id": "HistoryHit",
+      "name": "History Hit",
+      "p": 1,
+      "logo": "https://i.imgur.com/ulHoqlP.png",
+      "url": "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8",
+      "urls": [
+        "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "Germany",
+      "category": "Tarih ve Arkeoloji",
+      "id": "AutenticHistory",
+      "name": "Autentic History",
+      "p": 2,
+      "logo": "",
+      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8",
+      "urls": [
+        "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "category": "Tarih ve Arkeoloji",
+      "id": "HistoryHunters",
+      "name": "History Hunters",
+      "p": 3,
+      "logo": "",
+      "url": "https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8",
+      "urls": [
+        "https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "United States",
+      "category": "Tarih ve Arkeoloji",
+      "id": "MagellanTVNow",
+      "name": "MagellanTV Now",
+      "p": 4,
+      "logo": "",
+      "url": "https://amg00376-magellan-amg00376c5-samsung-au-1708.playouts.now.amagi.tv/playlist/amg00376-magellantv-magellantvnowww-samsungau/playlist.m3u8",
+      "urls": [
+        "https://amg00376-magellan-amg00376c5-samsung-au-1708.playouts.now.amagi.tv/playlist/amg00376-magellantv-magellantvnowww-samsungau/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "Germany",
+      "category": "Doğa ve Belgesel",
+      "id": "AdventureEarth",
+      "name": "Adventure Earth",
+      "p": 5,
+      "logo": "",
+      "url": "https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8",
+      "urls": [
+        "https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "category": "Doğa ve Belgesel",
+      "id": "BBCEarthFAST",
+      "name": "BBC Earth (FAST)",
+      "p": 6,
+      "logo": "https://i.imgur.com/nGSsUd4.png",
+      "url": "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8",
+      "urls": [
+        "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "Austria",
+      "category": "Doğa ve Belgesel",
+      "id": "TerraMaterWILD",
+      "name": "Terra Mater WILD (English)",
+      "p": 7,
+      "logo": "",
+      "url": "https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8",
+      "urls": [
+        "https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "South Africa",
+      "category": "Doğa ve Belgesel",
+      "id": "WildEarth",
+      "name": "WildEarth",
+      "p": 8,
+      "logo": "",
+      "url": "https://wildearth-plex.amagi.tv/masterR1080p.m3u8",
+      "urls": [
+        "https://wildearth-plex.amagi.tv/masterR1080p.m3u8",
+        "https://wildearth-plex.amagi.tv/master.m3u8"
+      ]
+    },
+    {
+      "country": "United States",
+      "category": "Doğa ve Belgesel",
+      "id": "DocumentaryPlusInternational",
+      "name": "Documentary+ International",
+      "p": 9,
+      "logo": "https://i.imgur.com/x57klfS.png",
+      "url": "https://1d153317c8db4250b3789601274e2402.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-887-DOCUMENTARYINTERNATIONAL-DOCUMENTARYPLUS/mt/documentaryplus/887/hls/master/playlist.m3u8",
+      "urls": [
+        "https://1d153317c8db4250b3789601274e2402.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-887-DOCUMENTARYINTERNATIONAL-DOCUMENTARYPLUS/mt/documentaryplus/887/hls/master/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "Saudi Arabia",
+      "category": "Doğa ve Belgesel",
+      "id": "AsharqDiscovery",
+      "name": "Asharq Discovery (Arapça)",
+      "p": 10,
+      "logo": "",
+      "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist.m3u8",
+      "urls": [
+        "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "South Africa",
+      "category": "Doğa ve Belgesel",
+      "id": "EarthTouch",
+      "name": "Earth Touch",
+      "p": 11,
+      "logo": "",
+      "url": "https://amg01397-amg01397c1-plex-us-6609.playouts.now.amagi.tv/playlist/amg01397-earthtouch-earthtouch-plexus/playlist.m3u8",
+      "urls": [
+        "https://amg01397-amg01397c1-plex-us-6609.playouts.now.amagi.tv/playlist/amg01397-earthtouch-earthtouch-plexus/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "United States",
+      "category": "Bilim ve Teknoloji",
+      "id": "CuriosityNOW",
+      "name": "Curiosity NOW",
+      "p": 12,
+      "logo": "https://i.imgur.com/gJ9eMaG.png",
+      "url": "https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8",
+      "urls": [
+        "https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg00170-curiositystream-amg00170c3-rakuten-us-2289.playouts.now.amagi.tv/playlist/amg00170-curiositystreamllcfast-curiositynowrow-rakutenus/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "United States",
+      "category": "Bilim ve Teknoloji",
+      "id": "MythBusters",
+      "name": "MythBusters",
+      "p": 13,
+      "logo": "",
+      "url": "https://d1cgf0ptrv4t22.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xvoparaodgcw9/Mythbusters_GB.m3u8",
+      "urls": [
+        "https://d1cgf0ptrv4t22.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xvoparaodgcw9/Mythbusters_GB.m3u8",
+        "https://d2bog959vw5xq.cloudfront.net/playlist/amg00627-banijayfast-mythbusters-samsungau/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "Germany",
+      "category": "Gezi",
+      "id": "AutenticTravel",
+      "name": "Autentic Travel",
+      "p": 14,
+      "logo": "",
+      "url": "https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8",
+      "urls": [
+        "https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "France",
+      "category": "Gezi",
+      "id": "EscapeTV",
+      "name": "Escape TV",
+      "p": 15,
+      "logo": "",
+      "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4da91549-1762-4d60-b8b7-db07ef7ee64b/manifest.m3u8",
+      "urls": [
+        "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4da91549-1762-4d60-b8b7-db07ef7ee64b/manifest.m3u8"
+      ]
+    },
+    {
+      "country": "Canada",
+      "category": "Manzara ve Müzik",
+      "id": "StingrayNaturescape",
+      "name": "Stingray Naturescape",
+      "p": 16,
+      "logo": "https://image.xumo.com/v1/channels/channel/99991252/168x168.png?type=color_onBlack",
+      "url": "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8",
+      "urls": [
+        "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8"
+      ]
+    },
+    {
+      "country": "United States",
+      "category": "Manzara ve Müzik",
+      "id": "eScapes",
+      "name": "eScapes",
+      "p": 17,
+      "logo": "https://image.xumo.com/v1/channels/channel/99991280/168x168.png?type=color_onBlack",
+      "url": "https://dai2.xumo.com/amagi_hls_data_xumo1212A-escapes/CDN/master.m3u8",
+      "urls": [
+        "https://dai2.xumo.com/amagi_hls_data_xumo1212A-escapes/CDN/master.m3u8"
+      ]
+    },
+    {
+      "country": "Canada",
+      "category": "Manzara ve Müzik",
+      "id": "ZenLIFE",
+      "name": "ZenLIFE by Stingray",
+      "p": 18,
+      "logo": "",
+      "url": "https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungbr/master.m3u8",
+      "urls": [
+        "https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungbr/master.m3u8"
+      ]
+    },
+    {
+      "country": "Canada",
+      "category": "Manzara ve Müzik",
+      "id": "StingrayHolidayscapes",
+      "name": "Stingray Holidayscapes",
+      "p": 19,
+      "logo": "",
+      "url": "https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8",
+      "urls": [
+        "https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8"
+      ]
+    },
+    {
+      "country": "United States",
+      "category": "Manzara ve Müzik",
+      "id": "NatureStreamTV",
+      "name": "NatureStream TV",
+      "p": 20,
+      "logo": "",
+      "url": "https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/naturestreamtv/master.m3u8",
+      "urls": [
+        "https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/naturestreamtv/master.m3u8"
+      ]
+    },
+    {
+      "country": "Italy",
+      "category": "Spor",
+      "id": "Sportitalia",
+      "name": "Sportitalia",
+      "p": 21,
+      "logo": "",
+      "url": "https://edge-001.streamup.eu/sportitalia/sihd_abr/playlist.m3u8",
+      "urls": [
+        "https://edge-001.streamup.eu/sportitalia/sihd_abr/playlist.m3u8",
+        "https://origin-001.streamup.eu/sportitalia/sihd_abr2/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "United States",
+      "category": "Spor",
+      "id": "PGATour",
+      "name": "PGA TOUR",
+      "p": 22,
+      "logo": "https://i.imgur.com/J0TY9dG.png",
+      "url": "https://d11k1mnrgfposz.cloudfront.net/playlist_1920x1080.m3u8",
+      "urls": [
+        "https://d11k1mnrgfposz.cloudfront.net/playlist_1920x1080.m3u8",
+        "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "United States",
+      "category": "Spor",
+      "id": "GolfPass",
+      "name": "GolfPass",
+      "p": 23,
+      "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB400000145_20240924T225013SQUARE.png",
+      "url": "https://d2icntm6fhxrry.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-egqimi4i6n3rh/master.m3u8",
+      "urls": [
+        "https://d2icntm6fhxrry.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-egqimi4i6n3rh/master.m3u8",
+        "https://d202koqm588atp.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-samsungtvplus-stitched-publica/samsungtvplus_us_golfpass_001.m3u8"
+      ]
+    },
+    {
+      "country": "United States",
+      "category": "Spor",
+      "id": "RacerSelect",
+      "name": "RACER Select (MAVTV Select)",
+      "p": 24,
+      "logo": "https://i.imgur.com/CurtYvn.png",
+      "url": "https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8",
+      "urls": [
+        "https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8",
+        "https://mavtv-mavtvglobal-1-eu.rakuten.wurl.tv/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "Austria",
+      "category": "Spor",
+      "id": "RedBullTV",
+      "name": "Red Bull TV",
+      "p": 25,
+      "logo": "",
+      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
+      "urls": [
+        "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
+        "https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "United States",
+      "category": "Spor",
+      "id": "SpeedSport1",
+      "name": "SPEED SPORT 1",
+      "p": 26,
+      "logo": "",
+      "url": "https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8",
+      "urls": [
+        "https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8"
+      ]
+    },
+    {
+      "country": "Germany",
+      "category": "Spor",
+      "id": "Motorvision",
+      "name": "Motorvision",
+      "p": 27,
+      "logo": "",
+      "url": "https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8",
+      "urls": [
+        "https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8"
+      ]
+    },
+    {
+      "country": "United States",
+      "category": "Spor",
+      "id": "FuelTV",
+      "name": "FUEL TV",
+      "p": 28,
+      "logo": "",
+      "url": "https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8",
+      "urls": [
+        "https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8"
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "category": "Spor",
+      "id": "RallyTVFAST",
+      "name": "Rally.TV FAST+",
+      "p": 29,
+      "logo": "",
+      "url": "https://dv1e2nq0r4g7p.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n8rallqdrsy49/cd1d84f8-1ec7-4b5b-9573-1179500ce4fa/0.m3u8",
+      "urls": [
+        "https://dv1e2nq0r4g7p.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n8rallqdrsy49/cd1d84f8-1ec7-4b5b-9573-1179500ce4fa/0.m3u8"
+      ]
+    },
+    {
+      "country": "United States",
+      "category": "Spor",
+      "id": "BilliardTV",
+      "name": "Billiard TV",
+      "p": 30,
+      "logo": "",
+      "url": "https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8",
+      "urls": [
+        "https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8",
+        "https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/billiard-tv/BILLIARDTV_SCTE.m3u8"
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "category": "Spor",
+      "id": "DPWorldTour",
+      "name": "DP World Tour",
+      "p": 31,
+      "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4600010KE_20260421T143337SQUARE.png",
+      "url": "https://jmp2.uk/stvp-US4600010KE",
+      "urls": [
+        "https://jmp2.uk/stvp-US4600010KE"
+      ]
+    }
+  ]
+}
