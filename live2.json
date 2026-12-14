@@ -1,0 +1,14 @@
+[
+  {
+    "kaynak": "json",
+    "name": "Türkiye Kanallarım",
+    "url": "https://raw.githubusercontent.com/alikund911/gunestv/main/GunesTV_Kisisel_Turkiye_v1.json",
+    "description": "Türkçe TV kanalları"
+  },
+  {
+    "kaynak": "json",
+    "name": "Yabancı Kanallarım",
+    "url": "https://raw.githubusercontent.com/alikund911/gunestv/main/GunesTV_Yabanci_Belgesel_Manzara_Spor_v3.json",
+    "description": "Belgesel, manzara ve spor kanalları"
+  }
+]
