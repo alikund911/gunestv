@@ -1,0 +1,114 @@
+{
+  "channels": [
+    {
+      "country": "Turkey",
+      "category": "Belgesel",
+      "id": "DMAX.tr",
+      "name": "DMAX",
+      "p": 1,
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/dmax.png",
+      "url": "https://dogus-live.daioncdn.net/dmax/dmax.m3u8",
+      "urls": [
+        "https://dogus-live.daioncdn.net/dmax/dmax.m3u8",
+        "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7"
+      ],
+      "epg_id": "DMAX.tr"
+    },
+    {
+      "country": "Turkey",
+      "category": "Belgesel",
+      "id": "TLC.tr",
+      "name": "TLC",
+      "p": 2,
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tlc.png",
+      "url": "https://dogus-live.daioncdn.net/tlc/tlc.m3u8",
+      "urls": [
+        "https://dogus-live.daioncdn.net/tlc/tlc.m3u8",
+        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469"
+      ],
+      "epg_id": "TLC.tr"
+    },
+    {
+      "country": "Turkey",
+      "category": "Belgesel",
+      "id": "TRTBelgesel.tr",
+      "name": "TRT Belgesel",
+      "p": 3,
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtbelgesel.png",
+      "url": "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8",
+      "urls": [
+        "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8",
+        "https://tv-trtbelgesel.medya.trt.com.tr/master_720.m3u8"
+      ],
+      "epg_id": "TRTBelgesel.tr"
+    },
+    {
+      "country": "Turkey",
+      "category": "Haber",
+      "id": "CNNTurk.tr",
+      "name": "CNN Türk",
+      "p": 4,
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cnnturk.png",
+      "url": "https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8",
+      "urls": [
+        "https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8",
+        "https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/track_4_1000/playlist.m3u8"
+      ],
+      "epg_id": "CNNTurk.tr"
+    },
+    {
+      "country": "Turkey",
+      "category": "Haber",
+      "id": "CNBCe.tr",
+      "name": "CNBC-e",
+      "p": 5,
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cnbce.png",
+      "url": "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8",
+      "urls": [
+        "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8"
+      ],
+      "epg_id": "CNBCe.tr"
+    },
+    {
+      "country": "Turkey",
+      "category": "Haber",
+      "id": "KozaTV.tr",
+      "name": "Koza TV",
+      "p": 6,
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kozatv.png",
+      "url": "https://www.youtube.com/watch?v=Upe7kEomEO0",
+      "urls": [
+        "https://www.youtube.com/watch?v=Upe7kEomEO0",
+        "https://www.youtube.com/channel/UC4Ohyy56H4EZAy0Pagsv3iA/live"
+      ]
+    },
+    {
+      "country": "Turkey",
+      "category": "Spor",
+      "id": "TRTSpor.tr",
+      "name": "TRT Spor",
+      "p": 7,
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtspor.png",
+      "url": "https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor",
+      "urls": [
+        "https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor",
+        "https://tv-trtspor1.medya.trt.com.tr/master_720.m3u8"
+      ],
+      "epg_id": "TRTSpor.tr"
+    },
+    {
+      "country": "Turkey",
+      "category": "Spor",
+      "id": "TRTSporYildiz.tr",
+      "name": "TRT Spor Yıldız",
+      "p": 8,
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtsporyildiz.png",
+      "url": "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor",
+      "urls": [
+        "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor",
+        "https://tv-trtspor2.medya.trt.com.tr/master_720.m3u8"
+      ],
+      "epg_id": "TRTSporYildiz.tr"
+    }
+  ]
+}
